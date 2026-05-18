@@ -1,0 +1,242 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: "Young Serif";
+    src: url("../fonts/young-serif/YoungSerif-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Outfit";
+    src: url("../fonts/outfit/Outfit-VariableFont_wght.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --white: #fff;
+    --rose-800: #7a284e;
+    --rose-50: #fff7fb;
+    --stone-900: #312e2c;
+    --stone-600: #5f564d;
+    --stone-150: #e3ddd7; 
+    --stone-100: #f3e5d7; 
+    --brown-800: #854632;
+
+    --font-heading: "Young Serif", serif;
+    --font-body: "Outfit", sans-serif;
+   
+    --font-weight-r: 400;
+    --font-weight-sb: 600;
+    --font-weight-b: 700;
+
+    --font-size-heading1: 2.5rem; /*40px*/
+    --font-size-heading1m: 2.25rem; /*36px*/
+    --font-size-heading2: 1.75rem; /*28px*/
+    --font-size-body1: 1.25rem; /*20px*/
+    --font-size-body2: 1rem; /*16px*/
+    
+    --line-height1: 100%;
+    --line-height2: 150%;
+    --letter-spacing: 0px;
+
+    --spacing-128: 8rem; /*128px*/
+    --spacing-48: 3rem; /*48px*/
+    --spacing-40: 2.5rem; /*40px*/
+    --spacing-32: 2rem; /*32px*/
+    --spacing-24: 1.5rem; /*24px*/
+    --spacing-16: 1rem; /*16px*/
+    --spacing-12: 0.75rem; /*12px*/
+    --spacing-8: 0.5rem; /*8px*/      
+}
+
+body {
+    background-color: var(--white);
+    margin: 0;
+    font-family: var(--font-body);
+}
+
+img {
+    display: block;
+    height: auto;
+    object-fit: cover;
+    width: 100%;
+}
+
+.recipe {
+    display: grid;
+    padding: var(--spacing-40) var(--spacing-32);
+    gap: var(--spacing-32);
+    max-width: 48rem; /*768px*/
+}
+
+.intro {
+    display: grid;
+    row-gap: var(--spacing-24);
+}
+
+h1 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-r);
+    font-size: var(--font-size-heading1m);
+    line-height: var(--line-height1);
+    letter-spacing: var(--letter-spacing);
+    color: var(--stone-900);
+}
+
+p {
+    font-weight: var(--font-weight-r);
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height2);
+    letter-spacing: var(--letter-spacing);
+    color: var(--stone-600);
+}
+
+.preparation {
+    background-color: var(--rose-50);
+    padding: var(--spacing-24);
+    display: grid;
+    row-gap: var(--spacing-16);
+}
+
+.preparation h2 {
+    font-weight: var(--font-weight-sb);
+    font-size: var(--font-size-body1);
+    line-height: var(--line-height2);
+    letter-spacing: var(--letter-spacing);
+    color: var(--rose-800);
+}
+
+ul, ol {
+    display: grid;
+    row-gap: var(--spacing-8);
+    padding-left: var(--spacing-24);
+}
+
+li {
+    font-weight: var(--font-weight-r);
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height2);
+    letter-spacing: var(--letter-spacing);
+}
+
+h2 {
+    font-family: var(--font-heading);
+    font-weight: var(--font-weight-b);
+    font-size: var(--font-size-heading2);
+    line-height: var(--line-height1);
+    letter-spacing: var(--letter-spacing);
+    color: var(--brown-800); 
+}
+
+.preparation li, .ingredients li, .instructions li {
+    color: var(--stone-600);
+    padding-left: 1rem;
+}
+
+.preparation li::marker {
+    color: var(--rose-800);
+}
+
+.ingredients li::marker, .instructions li::marker {
+    color: var(--brown-800);
+}
+
+section.instructions {
+    border-top: 1px solid var(--stone-150);
+    padding-top: var(--spacing-32);
+}
+.instructions li::marker {
+    font-weight: var(--font-weight-b);
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height2);
+    letter-spacing: var(--letter-spacing);
+}
+
+.ingredients, .instructions, .nutrition {
+    display: grid;
+    row-gap: var(--spacing-24);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+tr {
+  border-bottom: 1px solid var(--stone-150);
+}
+
+td {
+    padding: var(--spacing-12);
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+
+.name {
+    padding-left: var(--spacing-32);
+    font-weight: var(--font-weight-r);
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height2);
+    letter-spacing: var(--letter-spacing);
+    color: var(--stone-600);
+}
+
+.num {
+    padding-right: var(--spacing-32);
+    font-weight: var(--font-weight-b);
+    font-size: var(--font-size-body2);
+    line-height: var(--line-height2);
+    letter-spacing: var(--letter-spacing);
+    color: var(--brown-800);
+}
+
+.attribution { 
+    font-size: 0.6875rem; 
+    text-align: center; 
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+@media (min-width: 48rem) {
+
+    body {
+        padding: var(--spacing-128) var(--spacing-48);
+        width: 100%;
+        background-color: var(--stone-100);
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+    }
+
+    main {
+        background-color: var(--white);
+        padding: var(--spacing-40);
+        border-radius: 1.5rem;
+        max-width: 48rem;
+        width: 100%;
+        display: grid;
+        row-gap: var(--spacing-40);
+    }
+
+    main img {
+    border-radius: 0.75rem;
+}
+
+    .recipe {
+        padding: 0;
+    }
+}
